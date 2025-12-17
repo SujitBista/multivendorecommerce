@@ -1,0 +1,11 @@
+.next
+.turbo
+node_modules
+dist
+.env
+.env.local
+.env.production
+*.log
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
